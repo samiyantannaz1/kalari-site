@@ -1,15 +1,14 @@
-import type { NextConfig } from "next";
+﻿import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {
-  /* config options here */
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+const config: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  basePath,
+  images: {
+    unoptimized: true,
   },
 };
 
-export default nextConfig;
+export default config;
