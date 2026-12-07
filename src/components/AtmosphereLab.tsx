@@ -318,7 +318,7 @@ export default function AtmosphereLab({
             }}
           >
             <span className="absolute left-1/2 top-1/2 flex h-10 w-10 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-glow bg-ink/85 text-glow">
-              â€¹â€º
+          {"\u2039\u203A"}
             </span>
 
             <span className="absolute end-[calc(50%+8px)] top-[calc(50%+32px)] whitespace-nowrap border border-line bg-ink/70 px-2 font-mono text-[10px] tracking-widest max-sm:hidden">
@@ -375,7 +375,7 @@ export default function AtmosphereLab({
               aria-label="Previous style"
               className="h-10 w-10 border border-glow/30 bg-ink/60 text-lg backdrop-blur hover:border-glow"
             >
-              â€¹
+            {"\u2039"}
             </button>
 
             <span className="min-w-16 text-center font-mono text-xs tracking-widest text-mut">
@@ -389,7 +389,7 @@ export default function AtmosphereLab({
               aria-label="Next style"
               className="h-10 w-10 border border-glow/30 bg-ink/60 text-lg backdrop-blur hover:border-glow"
             >
-              â€º
+        {"\u203A"}
             </button>
           </div>
         </div>
